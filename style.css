@@ -1,0 +1,130 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", system-ui;
+}
+.container{
+    width: 100%;
+    min-height: 100vh;
+    background-color: #F1ECCE;
+    padding: 10px;
+}
+.todo{
+    background-color: #658E9C;
+    width: 100%;
+    max-width:800px;
+    margin: 100px auto 20px auto;
+    padding: 40px 30px 70px 30px;
+    border-radius: 10px;
+}
+.todo h2{
+    color: #0b0b28;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.todo h2 img{
+width: 30px;
+margin-left: 10px;
+}
+.row{
+    display: flex;
+    justify-content: space-between;
+    background: #edeef0;
+    border-radius: 30px;
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+input{
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 10px;
+    font-weight: 14px;
+
+}
+button{
+    border: none;
+    outline: none;
+    padding: 16px 50px;
+    background: #F6C5AF;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 40px;
+    font-weight: bold;
+}
+ul li{ 
+    list-style: none;
+    font-size: 19px;
+    cursor: pointer;
+    padding: 12px 8px 12px 50px ;
+    user-select: none;
+    position: relative;
+}
+ul li::before {
+    content: "";
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background-color: #fff;
+    transition: 0.3s;
+}
+ul li.checked::before {
+    background-color: #F6C5AF;
+    border-color: #F6C5AF;
+}
+ul li.checked::after {
+    content: "";
+    position: absolute;
+    left: 18px;
+    top: 50%;
+    width: 5px;
+    height: 10px;
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: translateY(-50%) rotate(45deg);
+}
+ul li.checked {
+    text-decoration: line-through;
+    color: #555;}
+
+ul li span {
+    position: absolute;
+    right: 0;
+    top: 1px;
+    width: 30px;
+    height: 30px;
+    font-size: 22px;
+    color: #555;
+    line-height: 30px;
+    text-align: center;
+    border-radius: 50%;
+}
+
+ul li span:hover {
+    background: #edeef0;
+}
+#filters {
+  text-align: center;
+  margin-bottom: 20px;
+}
+#filters button {
+  margin: 5px;
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  background-color: #F6C5AF;
+  cursor: pointer;
+  font-weight: bold;
+}
+#filters button.active {
+  background-color: #658E9C;
+  color: white;
+}
